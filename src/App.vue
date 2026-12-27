@@ -15,7 +15,7 @@ watchEffect(() => document.body.classList.toggle('is-tool', state.route.name !==
 
 onMounted(() => {
     refreshVehicles();
-    initNavigation();
+    void initNavigation();
 });
 </script>
 
